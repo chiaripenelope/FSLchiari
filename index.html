@@ -1,0 +1,330 @@
+<!DOCTYPE html><html class="light" lang="it" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Alessandro Marini | Portfolio PCTO</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Inter:wght@400;500&amp;family=JetBrains+Mono:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&amp;family=Inter:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#1e3a8a",
+                    "inverse-surface": "#2d3133",
+                    "outline-variant": "#c5c5d3",
+                    "on-surface-variant": "#444651",
+                    "tertiary-container": "#314156",
+                    "inverse-primary": "#b6c4ff",
+                    "secondary-fixed-dim": "#89ceff",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#f7f9fb",
+                    "surface-dim": "#d8dadc",
+                    "on-secondary-container": "#004666",
+                    "tertiary-fixed": "#d3e4fe",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed-variant": "#264191",
+                    "on-secondary-fixed": "#001e2f",
+                    "surface-container-highest": "#e0e3e5",
+                    "secondary-container": "#39b8fd",
+                    "pool-blue": "#0ea5e9",
+                    "ink-black": "#0f172a",
+                    "background": "#f7f9fb",
+                    "on-error": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "slate-surface": "#f8fafc",
+                    "on-tertiary": "#ffffff",
+                    "inverse-on-surface": "#eff1f3",
+                    "primary-fixed-dim": "#b6c4ff",
+                    "secondary-fixed": "#c9e6ff",
+                    "on-primary-container": "#90a8ff",
+                    "secondary": "#006591",
+                    "outline": "#757682",
+                    "surface": "#f7f9fb",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed-variant": "#004c6e",
+                    "deep-navy": "#1e3a8a",
+                    "tertiary": "#1b2b3f",
+                    "primary": "#00236f",
+                    "on-tertiary-fixed": "#0b1c30",
+                    "on-tertiary-container": "#9dadc6",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#eceef0",
+                    "surface-tint": "#4059aa",
+                    "on-primary-fixed": "#00164e",
+                    "on-surface": "#191c1e",
+                    "primary-fixed": "#dce1ff",
+                    "surface-container-high": "#e6e8ea",
+                    "surface-variant": "#e0e3e5",
+                    "on-background": "#191c1e",
+                    "surface-container-low": "#f2f4f6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-gap": "1rem",
+                    "section-padding": "5rem",
+                    "gutter": "1.5rem",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "label-caps": ["JetBrains Mono"],
+                    "headline-md": ["Hanken Grotesk"],
+                    "body-lg": ["Inter"],
+                    "display-lg-mobile": ["Hanken Grotesk"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Hanken Grotesk"],
+                    "headline-sm": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            left: 5px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: #0ea5e9;
+            opacity: 0.3;
+        }
+        .hover-lift {
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .hover-lift:hover {
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface-container-lowest dark:bg-surface border-b border-outline-variant dark:border-on-surface-variant transition-all duration-300 ease-in-out">
+<nav class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#percorso">Percorso</a>
+<a class="font-label-caps text-label-caps text-secondary border-b-2 border-secondary pb-1" href="#routine">Routine</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#competenze">Competenze</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#galleria">Galleria</a>
+</div>
+
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-gutter py-section-padding grid grid-cols-1 md:grid-cols-12 gap-12 items-center" id="percorso">
+<div class="md:col-span-7 transition-all duration-700 opacity-100 translate-y-0">
+<span class="font-label-caps text-label-caps text-pool-blue mb-4 block">PORTFOLIO PCTO</span>
+<h1 class="font-display-lg text-display-lg text-primary mb-6 leading-tight">
+                    Oltre lo Sport: Disciplina, Resilienza e Crescita Personale
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-xl">
+                    L'integrazione tra l'agonismo natatorio d'élite e il rigore accademico. Un percorso fondato sulla gestione del tempo e sul superamento costante dei propri limiti.
+                </p>
+<div class="flex gap-4">
+<button class="bg-primary text-on-primary font-label-caps px-8 py-4 flex items-center gap-2 group transition-all">
+                        IL MIO PERCORSO
+                        <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="md:col-span-5 relative group transition-all duration-700 opacity-100 translate-y-0">
+<div class="aspect-[3/4] overflow-hidden rounded-xl border border-outline-variant shadow-xl">
+<img alt="Alessandro Marini in focus" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe3eQXlJIGwdwCrf4Qw-3LjTqsjoR-DyOJKgH7kFGz-jyFoqQirba1BX6p8BnU00bkPYaPJIbmHmRW6uXqMcmHTMoXcfl0IVH4eFRx4oUuXKpMWhJTYPRObnhNiGF_8Gt_lA_HtwoE85hRh-0BcaQEHXkTyZbELNPAN4aHx2piDNFhAEdSDCvydRvnPxpQoV33LpIz6liAvIICDtvavudxdVan4NS-1Utz8qrDpeaEsEiB2yCmAg0ourySHtXgU6TzH-9mQ-ZvqQbd">
+</div>
+<div class="absolute -bottom-6 -left-6 bg-surface-container-lowest p-6 border border-outline-variant hidden lg:block">
+<div class="font-label-caps text-[10px] text-pool-blue mb-1">primo nazionale</div>
+<div class="font-headline-sm text-headline-sm text-primary">50m Dorso</div>
+</div>
+</div>
+</section>
+<!-- Routine Section -->
+<section class="bg-slate-surface py-section-padding" id="routine">
+<div class="max-w-container-max mx-auto px-gutter transition-all duration-700 opacity-100 translate-y-0">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">La Mia Routine</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">
+                        L'eccellenza non è un atto, ma un'abitudine. La mia settimana è scandita da un ritmo preciso che bilancia studio e vasca.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- Morning -->
+<div class="bg-surface-container-lowest p-8 border border-outline-variant relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-6xl" data-icon="light_mode">light_mode</span>
+</div>
+<div class="font-label-caps text-pool-blue mb-2">06:00 - 08:00</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Mattina</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Primo allenamento aerobico in vasca prima dell'inizio delle lezioni scolastiche.</p>
+</div>
+<!-- Afternoon -->
+<div class="bg-surface-container-lowest p-8 border border-outline-variant relative overflow-hidden group">
+<div class="font-label-caps text-pool-blue mb-2">14:00 - 17:00</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Pomeriggio</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Focus accademico intenso e sessioni di studio individuale post-scuola.</p>
+</div>
+<!-- Evening -->
+<div class="bg-surface-container-lowest p-8 border border-outline-variant relative overflow-hidden group">
+<div class="font-label-caps text-pool-blue mb-2">18:00 - 20:30</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Sera</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Allenamento tecnico e potenziamento a secco per la performance agonistica.</p>
+</div>
+<!-- Weekend -->
+<div class="bg-surface-container-lowest p-8 border border-outline-variant relative overflow-hidden group">
+<div class="font-label-caps text-pool-blue mb-2">SAB - DOM</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Fine Settimana</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Competizioni regionali, nazionali o sessioni di recupero attivo.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Soft Skills -->
+<section class="py-section-padding bg-surface-container-lowest" id="competenze">
+<div class="max-w-container-max mx-auto px-gutter transition-all duration-700 opacity-100 translate-y-0">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-xl">
+<span class="font-label-caps text-label-caps text-pool-blue mb-4 block">VALORI FONDANTI</span>
+<h2 class="font-headline-md text-headline-md text-primary">Soft Skills Acquisite in Vasca</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">
+                        Le competenze trasversali maturate nello sport diventano pilastri fondamentali nel contesto lavorativo e universitario.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Skill 1 -->
+<div class="p-10 border border-outline-variant hover-lift bg-surface-bright">
+<span class="material-symbols-outlined text-pool-blue text-4xl mb-6 block" data-icon="timer">timer</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Disciplina e Costanza</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            La capacità di mantenere un impegno costante, rispettando orari e carichi di lavoro anche nei momenti di massima pressione.
+                        </p>
+</div>
+<!-- Skill 2 -->
+<div class="p-10 border border-outline-variant hover-lift bg-surface-bright">
+<span class="material-symbols-outlined text-pool-blue text-4xl mb-6 block" data-icon="fitness_center">fitness_center</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Cultura del Sacrificio</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Resilienza mentale nel perseguire obiettivi a lungo termine, gestendo la fatica e trasformandola in energia costruttiva.
+                        </p>
+</div>
+<!-- Skill 3 -->
+<div class="p-10 border border-outline-variant hover-lift bg-surface-bright">
+<span class="material-symbols-outlined text-pool-blue text-4xl mb-6 block" data-icon="groups">groups</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Relazioni e Teamwork</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Consapevolezza che il successo individuale è alimentato dal confronto e dalla collaborazione costante con la squadra.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery -->
+<section class="py-section-padding" id="galleria">
+<div class="max-w-container-max mx-auto px-gutter transition-all duration-700 opacity-100 translate-y-0">
+<div class="mb-12">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">I Momenti</h2>
+<div class="h-1 w-20 bg-pool-blue"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="space-y-4">
+<div class="overflow-hidden rounded-lg border border-outline-variant group">
+<img alt="Focus in corsia" class="w-full grayscale hover:grayscale-0 transition-all duration-500 hover:scale-105" data-alt="A high-contrast, professional sports photograph of a competitive swimmer's hand slicing through crystal clear blue water in a modern Olympic-sized pool. The lighting is crisp and bright, highlighting individual water droplets and the athletic tension of the moment. The aesthetic is clean and academic, reflecting a minimal and disciplined lifestyle. The composition emphasizes technical precision and the quiet power of elite aquatic competition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKWjFPP4szu-7fYBNvB5303Y1WvIHr_5WIN-dV7sG0IkOgBZwjj-ErafjBwPHxVhWl-5yKAmz2RJDiit-pj1E86fBgTXoQIWQjrdgCbuYtFdaYAxSx0C4946cDyBa6nxo0usTy6MBhc_ZmAjp4XSkm6DAOAF0BkaOaNftHR7-gnMLVQdG5oLKCLiA3piuQbOW5_UNME8spP_ryrQK3T2J6HPS5SxX11CHn0cxQxnm_fy31iyr0e0O8qi3c2WF1RC6Q9e2iExdmQ8ZE">
+</div>
+<div class="aspect-[4/5] bg-primary flex flex-col justify-end p-8 text-white">
+<span class="font-label-caps text-[10px] opacity-70 mb-2">COMPETIZIONE</span>
+<h4 class="font-headline-sm">Campionati Regionali 2023</h4>
+</div>
+</div>
+<div class="space-y-4">
+<div class="aspect-[3/2] overflow-hidden rounded-lg border border-outline-variant group">
+<img alt="Atleta a bordo vasca" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 hover:scale-105" data-alt="A detailed portrait of a focused young athlete standing at the edge of an indoor swimming pool, with soft natural light streaming through large windows in the background. The scene is captured in a clean, modern style with a palette of deep navy and sky blue tones. The athlete's expression is one of disciplined determination and resilience, embodying the professional and academic spirit of the PCTO portfolio. The overall atmosphere is serene, structured, and high-performance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe3eQXlJIGwdwCrf4Qw-3LjTqsjoR-DyOJKgH7kFGz-jyFoqQirba1BX6p8BnU00bkPYaPJIbmHmRW6uXqMcmHTMoXcfl0IVH4eFRx4oUuXKpMWhJTYPRObnhNiGF_8Gt_lA_HtwoE85hRh-0BcaQEHXkTyZbELNPAN4aHx2piDNFhAEdSDCvydRvnPxpQoV33LpIz6liAvIICDtvavudxdVan4NS-1Utz8qrDpeaEsEiB2yCmAg0ourySHtXgU6TzH-9mQ-ZvqQbd">
+</div>
+<div class="aspect-square overflow-hidden rounded-lg border border-outline-variant group">
+<img alt="Allenamento mattutino" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 hover:scale-105" data-alt="An artistic shot of a swimming pool surface during an early morning training session, featuring geometric light patterns reflected on the vibrating water. The color scheme is dominated by cool blues and pristine whites, creating a minimalist and sophisticated visual experience. The lighting is high-key and bright, suggesting the start of a productive day. This image represents the calm but rigorous routine of a student-athlete dedicated to excellence in both sport and study." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKWjFPP4szu-7fYBNvB5303Y1WvIHr_5WIN-dV7sG0IkOgBZwjj-ErafjBwPHxVhWl-5yKAmz2RJDiit-pj1E86fBgTXoQIWQjrdgCbuYtFdaYAxSx0C4946cDyBa6nxo0usTy6MBhc_ZmAjp4XSkm6DAOAF0BkaOaNftHR7-gnMLVQdG5oLKCLiA3piuQbOW5_UNME8spP_ryrQK3T2J6HPS5SxX11CHn0cxQxnm_fy31iyr0e0O8qi3c2WF1RC6Q9e2iExdmQ8ZE">
+</div>
+</div>
+<div class="space-y-4">
+<div class="aspect-[3/4] bg-slate-surface border border-outline-variant flex flex-col items-center justify-center p-12 text-center group">
+<span class="material-symbols-outlined text-primary text-5xl mb-6 group-hover:scale-110 transition-transform" data-icon="description">description</span>
+<p class="font-body-md text-on-surface-variant italic mb-6">"Il nuoto mi ha insegnato che ogni millesimo conta, nello studio come nella vita."</p>
+<button class="font-label-caps text-secondary text-[10px] border-b border-secondary">SCARICA CV</button>
+</div>
+<div class="overflow-hidden rounded-lg border border-outline-variant group">
+<img alt="Preparazione gara" class="w-full grayscale hover:grayscale-0 transition-all duration-500 hover:scale-105" data-alt="A powerful wide-angle photograph capturing the scale and grandeur of a modern sports facility, with its structured architecture and clean lines. The swimming pool is the central focus, its surface perfectly still and reflecting the overhead lighting. The mood is one of anticipation and quiet discipline, aligning with the corporate-minimalist aesthetic of the portfolio. The palette features deep navy accents and bright, airy whites, emphasizing clarity and high-level performance in a professional setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe3eQXlJIGwdwCrf4Qw-3LjTqsjoR-DyOJKgH7kFGz-jyFoqQirba1BX6p8BnU00bkPYaPJIbmHmRW6uXqMcmHTMoXcfl0IVH4eFRx4oUuXKpMWhJTYPRObnhNiGF_8Gt_lA_HtwoE85hRh-0BcaQEHXkTyZbELNPAN4aHx2piDNFhAEdSDCvydRvnPxpQoV33LpIz6liAvIICDtvavudxdVan4NS-1Utz8qrDpeaEsEiB2yCmAg0ourySHtXgU6TzH-9mQ-ZvqQbd">
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-padding bg-surface-container-lowest dark:bg-surface border-t border-outline-variant dark:border-on-surface-variant">
+<div class="flex flex-col items-center justify-center gap-stack-gap text-center px-gutter w-full">
+
+<div class="flex gap-6 my-4">
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="#">Accordi PCTO</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="#">Documentazione</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-80">
+                © 2024 Alessandro Marini - PCTO Portfolio Sport &amp; Studio
+            </p>
+</div>
+</footer>
+<script>
+        // Simple scroll behavior for the header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('h-16', 'shadow-sm');
+                header.classList.remove('h-20');
+            } else {
+                header.classList.add('h-20');
+                header.classList.remove('h-16', 'shadow-sm');
+            }
+        });
+
+        // Intersection Observer for fade-in effect
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-8');
+            observer.observe(el);
+        });
+    </script>
+
+
+</body></html>
